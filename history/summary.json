@@ -113,9 +113,9 @@
     "status": "down",
     "uptime": "96.84%",
     "uptimeDay": "73.06%",
-    "uptimeWeek": "44.53%",
+    "uptimeWeek": "43.57%",
     "uptimeMonth": "51.60%",
-    "uptimeYear": "87.53%",
+    "uptimeYear": "87.51%",
     "time": 3540,
     "timeDay": 3995,
     "timeWeek": 3589,
@@ -202,7 +202,7 @@
       "2026-12-12": 723,
       "2026-12-14": 1410,
       "2026-12-13": 513,
-      "2026-12-15": 12
+      "2026-12-15": 109
     }
   },
   {
@@ -358,11 +358,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sikola.unhas.ac.id.ico",
     "slug": "sikola-unhas",
     "status": "down",
-    "uptime": "72.14%",
+    "uptime": "72.13%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "9.71%",
+    "uptimeYear": "9.70%",
     "time": 1430,
     "timeDay": 0,
     "timeWeek": 0,
@@ -388,7 +388,7 @@
       "2025-12-17": 478,
       "2026-01-09": 108,
       "2026-01-24": 16,
-      "2026-12-15": 1035,
+      "2026-12-15": 1132,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -829,7 +829,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1035,
+      "2026-12-15": 1132,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1704,7 +1704,7 @@
     "timeMonth": 0,
     "timeYear": 1174,
     "dailyMinutesDown": {
-      "2026-12-15": 1035,
+      "2026-12-15": 1133,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -2192,7 +2192,7 @@
     "timeDay": 2568,
     "timeWeek": 2341,
     "timeMonth": 2563,
-    "timeYear": 4499,
+    "timeYear": 4500,
     "dailyMinutesDown": {
       "2026-03-20": 103,
       "2026-03-22": 40,
@@ -2608,7 +2608,7 @@
     "slug": "fakultas-kedokteran-gigi",
     "status": "up",
     "uptime": "98.76%",
-    "uptimeDay": "3.26%",
+    "uptimeDay": "10.04%",
     "uptimeWeek": "79.48%",
     "uptimeMonth": "88.48%",
     "uptimeYear": "95.70%",
@@ -2992,7 +2992,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1036,
+      "2026-12-15": 1133,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
