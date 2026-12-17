@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/unhas.ac.id.ico",
     "slug": "unhas-main",
     "status": "down",
-    "uptime": "99.02%",
-    "uptimeDay": "94.11%",
-    "uptimeWeek": "99.16%",
-    "uptimeMonth": "88.46%",
-    "uptimeYear": "96.11%",
+    "uptime": "99.01%",
+    "uptimeDay": "91.67%",
+    "uptimeWeek": "98.81%",
+    "uptimeMonth": "88.38%",
+    "uptimeYear": "96.10%",
     "time": 3653,
     "timeDay": 3956,
     "timeWeek": 3837,
-    "timeMonth": 3829,
+    "timeMonth": 3826,
     "timeYear": 4007,
     "dailyMinutesDown": {
       "2026-04-22": 56,
@@ -103,7 +103,7 @@
       "2026-12-03": 324,
       "2026-12-06": 496,
       "2026-12-09": 861,
-      "2026-12-17": 85
+      "2026-12-17": 120
     }
   },
   {
@@ -115,12 +115,12 @@
     "uptime": "96.79%",
     "uptimeDay": "34.74%",
     "uptimeWeek": "41.35%",
-    "uptimeMonth": "49.67%",
+    "uptimeMonth": "49.65%",
     "uptimeYear": "87.30%",
     "time": 3548,
     "timeDay": 3914,
     "timeWeek": 3670,
-    "timeMonth": 3714,
+    "timeMonth": 3717,
     "timeYear": 3722,
     "dailyMinutesDown": {
       "2026-09-24": 452,
@@ -204,7 +204,7 @@
       "2026-12-13": 513,
       "2026-12-16": 974,
       "2026-12-15": 417,
-      "2026-12-17": 232
+      "2026-12-17": 267
     }
   },
   {
@@ -221,7 +221,7 @@
     "time": 760,
     "timeDay": 680,
     "timeWeek": 592,
-    "timeMonth": 494,
+    "timeMonth": 500,
     "timeYear": 732,
     "dailyMinutesDown": {
       "2026-01-02": 698,
@@ -255,15 +255,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/sso.unhas.ac.id.ico",
     "slug": "sso-unhas",
     "status": "down",
-    "uptime": "99.44%",
-    "uptimeDay": "94.76%",
-    "uptimeWeek": "99.25%",
-    "uptimeMonth": "95.70%",
-    "uptimeYear": "97.77%",
+    "uptime": "99.43%",
+    "uptimeDay": "92.34%",
+    "uptimeWeek": "98.91%",
+    "uptimeMonth": "95.62%",
+    "uptimeYear": "97.76%",
     "time": 1527,
     "timeDay": 1301,
     "timeWeek": 1241,
-    "timeMonth": 1230,
+    "timeMonth": 1229,
     "timeYear": 1523,
     "dailyMinutesDown": {
       "2026-01-10": 31,
@@ -350,7 +350,7 @@
       "2026-11-28": 6,
       "2026-12-01": 637,
       "2026-12-03": 320,
-      "2026-12-17": 75
+      "2026-12-17": 110
     }
   },
   {
@@ -388,7 +388,7 @@
       "2025-12-18": 1440,
       "2026-01-09": 108,
       "2026-01-24": 16,
-      "2026-12-17": 267,
+      "2026-12-17": 302,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -713,15 +713,15 @@
     "slug": "dikmawa",
     "status": "down",
     "uptime": "98.58%",
-    "uptimeDay": "84.01%",
-    "uptimeWeek": "97.72%",
-    "uptimeMonth": "95.39%",
+    "uptimeDay": "81.59%",
+    "uptimeWeek": "97.37%",
+    "uptimeMonth": "95.31%",
     "uptimeYear": "94.37%",
     "time": 2120,
     "timeDay": 2745,
     "timeWeek": 2737,
-    "timeMonth": 3509,
-    "timeYear": 2221,
+    "timeMonth": 3550,
+    "timeYear": 2223,
     "dailyMinutesDown": {
       "2026-02-28": 15,
       "2026-03-01": 114,
@@ -811,7 +811,7 @@
       "2026-11-28": 1,
       "2026-12-01": 634,
       "2026-12-03": 317,
-      "2026-12-17": 230
+      "2026-12-17": 265
     }
   },
   {
@@ -831,7 +831,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 267,
+      "2026-12-17": 302,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -1205,15 +1205,15 @@
     "slug": "fakultas-kedokteran",
     "status": "down",
     "uptime": "98.53%",
-    "uptimeDay": "95.47%",
-    "uptimeWeek": "99.35%",
-    "uptimeMonth": "95.82%",
-    "uptimeYear": "94.90%",
+    "uptimeDay": "93.05%",
+    "uptimeWeek": "99.01%",
+    "uptimeMonth": "95.74%",
+    "uptimeYear": "94.89%",
     "time": 2660,
     "timeDay": 2700,
     "timeWeek": 2703,
-    "timeMonth": 2891,
-    "timeYear": 2702,
+    "timeMonth": 2833,
+    "timeYear": 2704,
     "dailyMinutesDown": {
       "2026-03-25": 32,
       "2026-03-26": 65,
@@ -1294,7 +1294,7 @@
       "2026-11-29": 201,
       "2026-12-01": 629,
       "2026-12-03": 312,
-      "2026-12-17": 65
+      "2026-12-17": 100
     }
   },
   {
@@ -1304,15 +1304,15 @@
     "slug": "fakultas-ekonomi",
     "status": "down",
     "uptime": "98.84%",
-    "uptimeDay": "95.80%",
-    "uptimeWeek": "99.40%",
-    "uptimeMonth": "95.88%",
-    "uptimeYear": "95.97%",
+    "uptimeDay": "93.39%",
+    "uptimeWeek": "99.06%",
+    "uptimeMonth": "95.80%",
+    "uptimeYear": "95.96%",
     "time": 2987,
     "timeDay": 4772,
     "timeWeek": 3152,
-    "timeMonth": 3694,
-    "timeYear": 3084,
+    "timeMonth": 3613,
+    "timeYear": 3086,
     "dailyMinutesDown": {
       "2026-04-21": 738,
       "2026-04-22": 868,
@@ -1380,7 +1380,7 @@
       "2026-11-29": 196,
       "2026-12-01": 625,
       "2026-12-03": 307,
-      "2026-12-17": 60
+      "2026-12-17": 95
     }
   },
   {
@@ -1390,15 +1390,15 @@
     "slug": "fakultas-ikp",
     "status": "down",
     "uptime": "98.65%",
-    "uptimeDay": "96.14%",
-    "uptimeWeek": "99.45%",
-    "uptimeMonth": "95.95%",
-    "uptimeYear": "95.31%",
+    "uptimeDay": "93.72%",
+    "uptimeWeek": "99.10%",
+    "uptimeMonth": "95.87%",
+    "uptimeYear": "95.30%",
     "time": 2483,
     "timeDay": 3217,
     "timeWeek": 2447,
-    "timeMonth": 2429,
-    "timeYear": 2584,
+    "timeMonth": 2424,
+    "timeYear": 2586,
     "dailyMinutesDown": {
       "2026-03-29": 22,
       "2026-03-30": 135,
@@ -1474,7 +1474,7 @@
       "2026-11-29": 191,
       "2026-12-01": 621,
       "2026-12-03": 302,
-      "2026-12-17": 56
+      "2026-12-17": 90
     }
   },
   {
@@ -1484,15 +1484,15 @@
     "slug": "fakultas-km",
     "status": "down",
     "uptime": "98.68%",
-    "uptimeDay": "96.47%",
-    "uptimeWeek": "99.50%",
-    "uptimeMonth": "96.01%",
-    "uptimeYear": "95.42%",
+    "uptimeDay": "94.06%",
+    "uptimeWeek": "99.15%",
+    "uptimeMonth": "95.93%",
+    "uptimeYear": "95.41%",
     "time": 2840,
     "timeDay": 2676,
     "timeWeek": 2634,
-    "timeMonth": 2715,
-    "timeYear": 2900,
+    "timeMonth": 2716,
+    "timeYear": 2901,
     "dailyMinutesDown": {
       "2026-03-13": 53,
       "2026-03-14": 97,
@@ -1578,7 +1578,7 @@
       "2026-11-29": 187,
       "2026-12-01": 616,
       "2026-12-03": 300,
-      "2026-12-17": 51
+      "2026-12-17": 86
     }
   },
   {
@@ -1587,16 +1587,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/farmasi.unhas.ac.id.ico",
     "slug": "fakultas-farmasi",
     "status": "down",
-    "uptime": "98.54%",
-    "uptimeDay": "96.80%",
-    "uptimeWeek": "99.54%",
-    "uptimeMonth": "96.06%",
+    "uptime": "98.53%",
+    "uptimeDay": "94.39%",
+    "uptimeWeek": "99.20%",
+    "uptimeMonth": "95.98%",
     "uptimeYear": "94.91%",
     "time": 2216,
     "timeDay": 2086,
     "timeWeek": 2179,
-    "timeMonth": 2234,
-    "timeYear": 2248,
+    "timeMonth": 2233,
+    "timeYear": 2250,
     "dailyMinutesDown": {
       "2026-03-16": 104,
       "2026-03-17": 145,
@@ -1686,7 +1686,7 @@
       "2026-11-29": 182,
       "2026-12-01": 612,
       "2026-12-03": 297,
-      "2026-12-17": 46
+      "2026-12-17": 81
     }
   },
   {
@@ -1706,7 +1706,7 @@
     "timeMonth": 0,
     "timeYear": 1170,
     "dailyMinutesDown": {
-      "2026-12-17": 267,
+      "2026-12-17": 302,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -2079,16 +2079,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/fisip.unhas.ac.id.ico",
     "slug": "fakultas-isip",
     "status": "down",
-    "uptime": "98.04%",
-    "uptimeDay": "97.16%",
-    "uptimeWeek": "99.59%",
-    "uptimeMonth": "96.12%",
-    "uptimeYear": "93.18%",
+    "uptime": "98.03%",
+    "uptimeDay": "94.75%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "96.04%",
+    "uptimeYear": "93.17%",
     "time": 2854,
     "timeDay": 2214,
     "timeWeek": 2704,
-    "timeMonth": 2607,
-    "timeYear": 2881,
+    "timeMonth": 2613,
+    "timeYear": 2883,
     "dailyMinutesDown": {
       "2026-03-26": 65,
       "2026-03-27": 26,
@@ -2176,7 +2176,7 @@
       "2026-11-29": 177,
       "2026-12-01": 607,
       "2026-12-03": 295,
-      "2026-12-17": 41
+      "2026-12-17": 76
     }
   },
   {
@@ -2186,14 +2186,14 @@
     "slug": "fakultas-pertanian",
     "status": "down",
     "uptime": "98.57%",
-    "uptimeDay": "97.49%",
-    "uptimeWeek": "99.64%",
-    "uptimeMonth": "96.18%",
-    "uptimeYear": "95.04%",
+    "uptimeDay": "95.09%",
+    "uptimeWeek": "99.30%",
+    "uptimeMonth": "96.10%",
+    "uptimeYear": "95.03%",
     "time": 4497,
     "timeDay": 2187,
     "timeWeek": 2337,
-    "timeMonth": 2562,
+    "timeMonth": 2526,
     "timeYear": 4501,
     "dailyMinutesDown": {
       "2026-03-20": 21,
@@ -2274,7 +2274,7 @@
       "2026-11-29": 172,
       "2026-12-01": 604,
       "2026-12-03": 292,
-      "2026-12-17": 36
+      "2026-12-17": 71
     }
   },
   {
@@ -2284,15 +2284,15 @@
     "slug": "fakultas-peternakan",
     "status": "down",
     "uptime": "98.77%",
-    "uptimeDay": "97.82%",
-    "uptimeWeek": "99.69%",
-    "uptimeMonth": "96.24%",
-    "uptimeYear": "95.74%",
+    "uptimeDay": "95.42%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "96.16%",
+    "uptimeYear": "95.73%",
     "time": 2030,
     "timeDay": 4431,
     "timeWeek": 2593,
-    "timeMonth": 2675,
-    "timeYear": 2108,
+    "timeMonth": 2673,
+    "timeYear": 2110,
     "dailyMinutesDown": {
       "2026-03-14": 45,
       "2026-03-16": 104,
@@ -2380,7 +2380,7 @@
       "2026-11-29": 167,
       "2026-12-01": 599,
       "2026-12-03": 289,
-      "2026-12-17": 31
+      "2026-12-17": 66
     }
   },
   {
@@ -2390,15 +2390,15 @@
     "slug": "fakultas-kehutanan",
     "status": "down",
     "uptime": "98.51%",
-    "uptimeDay": "98.16%",
-    "uptimeWeek": "99.74%",
-    "uptimeMonth": "96.30%",
-    "uptimeYear": "94.83%",
+    "uptimeDay": "95.75%",
+    "uptimeWeek": "99.39%",
+    "uptimeMonth": "96.22%",
+    "uptimeYear": "94.82%",
     "time": 2303,
     "timeDay": 2326,
     "timeWeek": 2314,
-    "timeMonth": 2688,
-    "timeYear": 2329,
+    "timeMonth": 2698,
+    "timeYear": 2331,
     "dailyMinutesDown": {
       "2026-03-21": 27,
       "2026-03-22": 33,
@@ -2490,7 +2490,7 @@
       "2026-11-29": 163,
       "2026-12-01": 594,
       "2026-12-03": 286,
-      "2026-12-17": 27
+      "2026-12-17": 61
     }
   },
   {
@@ -2507,7 +2507,7 @@
     "time": 1722,
     "timeDay": 1376,
     "timeWeek": 1401,
-    "timeMonth": 1387,
+    "timeMonth": 1382,
     "timeYear": 1703,
     "dailyMinutesDown": {
       "2026-01-15": 17,
@@ -2678,15 +2678,15 @@
     "slug": "fakultas-vokasi",
     "status": "down",
     "uptime": "98.69%",
-    "uptimeDay": "98.51%",
-    "uptimeWeek": "99.79%",
-    "uptimeMonth": "96.40%",
+    "uptimeDay": "96.11%",
+    "uptimeWeek": "99.44%",
+    "uptimeMonth": "96.32%",
     "uptimeYear": "95.44%",
     "time": 2677,
     "timeDay": 2395,
     "timeWeek": 2457,
-    "timeMonth": 2825,
-    "timeYear": 2781,
+    "timeMonth": 2820,
+    "timeYear": 2783,
     "dailyMinutesDown": {
       "2026-03-30": 46,
       "2026-04-01": 128,
@@ -2766,7 +2766,7 @@
       "2026-11-29": 153,
       "2026-12-01": 585,
       "2026-12-03": 282,
-      "2026-12-17": 21
+      "2026-12-17": 56
     }
   },
   {
@@ -2776,15 +2776,15 @@
     "slug": "fakultas-keperawatan",
     "status": "down",
     "uptime": "98.81%",
-    "uptimeDay": "98.84%",
-    "uptimeWeek": "99.83%",
-    "uptimeMonth": "96.45%",
-    "uptimeYear": "95.87%",
+    "uptimeDay": "96.45%",
+    "uptimeWeek": "99.49%",
+    "uptimeMonth": "96.37%",
+    "uptimeYear": "95.86%",
     "time": 3110,
     "timeDay": 4173,
     "timeWeek": 4326,
-    "timeMonth": 4828,
-    "timeYear": 3329,
+    "timeMonth": 4842,
+    "timeYear": 3334,
     "dailyMinutesDown": {
       "2026-05-28": 550,
       "2026-05-27": 503,
@@ -2868,7 +2868,7 @@
       "2026-11-29": 148,
       "2026-12-01": 582,
       "2026-12-03": 280,
-      "2026-12-17": 17
+      "2026-12-17": 51
     }
   },
   {
@@ -2878,15 +2878,15 @@
     "slug": "fakultas-mipa",
     "status": "down",
     "uptime": "98.76%",
-    "uptimeDay": "99.17%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "97.15%",
-    "uptimeYear": "95.69%",
+    "uptimeDay": "96.78%",
+    "uptimeWeek": "99.54%",
+    "uptimeMonth": "97.07%",
+    "uptimeYear": "95.68%",
     "time": 2394,
     "timeDay": 4203,
     "timeWeek": 2611,
     "timeMonth": 2788,
-    "timeYear": 2462,
+    "timeYear": 2464,
     "dailyMinutesDown": {
       "2026-03-14": 22,
       "2026-03-16": 104,
@@ -2976,7 +2976,7 @@
       "2026-11-20": 44,
       "2026-11-29": 143,
       "2026-12-01": 577,
-      "2026-12-17": 12
+      "2026-12-17": 46
     }
   },
   {
@@ -2996,7 +2996,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 268,
+      "2026-12-17": 303,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -3369,16 +3369,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/lp2m.unhas.ac.id.ico",
     "slug": "lp-2-m",
     "status": "down",
-    "uptime": "98.79%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "97.21%",
+    "uptime": "98.78%",
+    "uptimeDay": "97.45%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "97.13%",
     "uptimeYear": "95.78%",
     "time": 2751,
     "timeDay": 2365,
     "timeWeek": 2287,
-    "timeMonth": 2691,
-    "timeYear": 2900,
+    "timeMonth": 2637,
+    "timeYear": 2904,
     "dailyMinutesDown": {
       "2026-03-10": 39,
       "2026-03-12": 89,
@@ -3464,7 +3464,7 @@
       "2026-11-20": 39,
       "2026-11-29": 139,
       "2026-12-01": 572,
-      "2026-12-17": 2
+      "2026-12-17": 37
     }
   }
 ]
