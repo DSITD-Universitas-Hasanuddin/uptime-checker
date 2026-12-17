@@ -7,14 +7,14 @@
     "status": "up",
     "uptime": "99.01%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "98.15%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "88.66%",
     "uptimeYear": "96.10%",
     "time": 3653,
     "timeDay": 3956,
-    "timeWeek": 3923,
+    "timeWeek": 3837,
     "timeMonth": 3829,
-    "timeYear": 4001,
+    "timeYear": 4007,
     "dailyMinutesDown": {
       "2026-04-22": 168,
       "2026-04-23": 129,
@@ -110,19 +110,18 @@
     "url": "https://apps.unhas.ac.id",
     "icon": "https://icons.duckduckgo.com/ip3/apps.unhas.ac.id.ico",
     "slug": "apps",
-    "status": "up",
-    "uptime": "96.79%",
-    "uptimeDay": "10.37%",
-    "uptimeWeek": "37.87%",
-    "uptimeMonth": "49.74%",
-    "uptimeYear": "87.32%",
+    "status": "down",
+    "uptime": "96.80%",
+    "uptimeDay": "34.74%",
+    "uptimeWeek": "41.35%",
+    "uptimeMonth": "49.71%",
+    "uptimeYear": "87.35%",
     "time": 3546,
     "timeDay": 3914,
     "timeWeek": 3670,
     "timeMonth": 3714,
-    "timeYear": 3719,
+    "timeYear": 3722,
     "dailyMinutesDown": {
-      "2026-09-23": 154,
       "2026-09-24": 452,
       "2026-09-25": 841,
       "2026-09-26": 552,
@@ -203,7 +202,8 @@
       "2026-12-14": 1410,
       "2026-12-13": 513,
       "2026-12-16": 974,
-      "2026-12-15": 417
+      "2026-12-15": 417,
+      "2026-12-17": 11
     }
   },
   {
@@ -221,7 +221,7 @@
     "timeDay": 519,
     "timeWeek": 556,
     "timeMonth": 483,
-    "timeYear": 733,
+    "timeYear": 732,
     "dailyMinutesDown": {
       "2026-01-02": 698,
       "2026-01-01": 1440,
@@ -239,7 +239,6 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 479,
       "2026-01-09": 109,
       "2026-01-24": 16,
       "2026-03-07": 187,
@@ -359,16 +358,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/sikola.unhas.ac.id.ico",
     "slug": "sikola-unhas",
     "status": "down",
-    "uptime": "72.07%",
+    "uptime": "72.06%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "9.42%",
+    "uptimeYear": "9.35%",
     "time": 1432,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1398,
+    "timeYear": 1403,
     "dailyMinutesDown": {
       "2026-01-02": 698,
       "2026-01-01": 1440,
@@ -386,10 +385,10 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 478,
       "2026-01-09": 108,
       "2026-01-24": 16,
-      "2026-12-16": 1124,
+      "2026-12-17": 46,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -711,19 +710,18 @@
     "url": "https://dikmawa.unhas.ac.id",
     "icon": "https://icons.duckduckgo.com/ip3/dikmawa.unhas.ac.id.ico",
     "slug": "dikmawa",
-    "status": "up",
+    "status": "down",
     "uptime": "98.59%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.92%",
-    "uptimeYear": "94.41%",
-    "time": 2118,
-    "timeDay": 2133,
-    "timeWeek": 2649,
-    "timeMonth": 3514,
-    "timeYear": 2218,
+    "uptimeDay": "99.36%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "95.90%",
+    "uptimeYear": "94.42%",
+    "time": 2120,
+    "timeDay": 2745,
+    "timeWeek": 2737,
+    "timeMonth": 3509,
+    "timeYear": 2221,
     "dailyMinutesDown": {
-      "2026-02-27": 33,
       "2026-02-28": 15,
       "2026-03-01": 114,
       "2026-03-02": 150,
@@ -811,7 +809,8 @@
       "2026-11-29": 205,
       "2026-11-28": 1,
       "2026-12-01": 634,
-      "2026-12-03": 317
+      "2026-12-03": 317,
+      "2026-12-17": 9
     }
   },
   {
@@ -831,7 +830,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 1124,
+      "2026-12-17": 46,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1194,8 +1194,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -1695,7 +1694,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ilmubudaya.unhas.ac.id.ico",
     "slug": "fakultas-ilmu-budaya",
     "status": "down",
-    "uptime": "30.88%",
+    "uptime": "30.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1704,9 +1703,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1162,
+    "timeYear": 1170,
     "dailyMinutesDown": {
-      "2026-12-16": 1124,
+      "2026-12-17": 46,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -2069,8 +2069,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -2194,7 +2193,7 @@
     "timeDay": 2187,
     "timeWeek": 2337,
     "timeMonth": 2562,
-    "timeYear": 4496,
+    "timeYear": 4500,
     "dailyMinutesDown": {
       "2026-03-20": 103,
       "2026-03-22": 40,
@@ -2291,7 +2290,7 @@
     "timeDay": 4431,
     "timeWeek": 2593,
     "timeMonth": 2675,
-    "timeYear": 2107,
+    "timeYear": 2108,
     "dailyMinutesDown": {
       "2026-03-13": 30,
       "2026-03-14": 45,
@@ -2782,7 +2781,7 @@
     "timeDay": 4173,
     "timeWeek": 4326,
     "timeMonth": 4828,
-    "timeYear": 3328,
+    "timeYear": 3329,
     "dailyMinutesDown": {
       "2026-05-25": 54,
       "2026-05-24": 384,
@@ -2994,7 +2993,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 1125,
+      "2026-12-17": 47,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -3357,8 +3357,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -3376,7 +3375,7 @@
     "timeDay": 2365,
     "timeWeek": 2287,
     "timeMonth": 2691,
-    "timeYear": 2899,
+    "timeYear": 2900,
     "dailyMinutesDown": {
       "2026-03-09": 23,
       "2026-03-10": 39,
