@@ -7,14 +7,14 @@
     "status": "up",
     "uptime": "98.94%",
     "uptimeDay": "87.74%",
-    "uptimeWeek": "84.49%",
+    "uptimeWeek": "85.89%",
     "uptimeMonth": "88.45%",
     "uptimeYear": "95.80%",
     "time": 3710,
     "timeDay": 3517,
-    "timeWeek": 3801,
+    "timeWeek": 3896,
     "timeMonth": 3810,
-    "timeYear": 4057,
+    "timeYear": 4062,
     "dailyMinutesDown": {
       "2026-05-02": 36,
       "2026-05-05": 91,
@@ -112,19 +112,18 @@
     "url": "https://apps.unhas.ac.id",
     "icon": "https://icons.duckduckgo.com/ip3/apps.unhas.ac.id.ico",
     "slug": "apps",
-    "status": "up",
-    "uptime": "96.71%",
-    "uptimeDay": "61.42%",
-    "uptimeWeek": "52.81%",
-    "uptimeMonth": "50.65%",
-    "uptimeYear": "86.92%",
-    "time": 3583,
-    "timeDay": 3761,
-    "timeWeek": 3732,
+    "status": "down",
+    "uptime": "96.72%",
+    "uptimeDay": "61.49%",
+    "uptimeWeek": "54.11%",
+    "uptimeMonth": "50.61%",
+    "uptimeYear": "86.97%",
+    "time": 3586,
+    "timeDay": 3715,
+    "timeWeek": 3788,
     "timeMonth": 3705,
-    "timeYear": 3751,
+    "timeYear": 3753,
     "dailyMinutesDown": {
-      "2026-09-29": 271,
       "2026-09-30": 710,
       "2026-10-01": 954,
       "2026-10-02": 474,
@@ -207,7 +206,8 @@
       "2026-12-22": 727,
       "2026-12-21": 853,
       "2026-12-23": 748,
-      "2026-12-24": 541
+      "2026-12-24": 547,
+      "2026-12-25": 8
     }
   },
   {
@@ -220,7 +220,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.44%",
+    "uptimeYear": "97.49%",
     "time": 757,
     "timeDay": 442,
     "timeWeek": 425,
@@ -235,7 +235,6 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
       "2026-01-09": 109,
       "2026-01-24": 16,
       "2026-03-07": 187,
@@ -356,7 +355,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/sikola.unhas.ac.id.ico",
     "slug": "sikola-unhas",
     "status": "down",
-    "uptime": "71.59%",
+    "uptime": "71.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -365,7 +364,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1403,
+    "timeYear": 1401,
     "dailyMinutesDown": {
       "2026-01-02": 698,
       "2026-01-01": 1440,
@@ -375,10 +374,10 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
       "2026-01-09": 108,
       "2026-01-24": 16,
-      "2026-12-24": 1196,
+      "2026-12-25": 9,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -718,7 +717,7 @@
     "timeDay": 2183,
     "timeWeek": 2302,
     "timeMonth": 2509,
-    "timeYear": 2246,
+    "timeYear": 2248,
     "dailyMinutesDown": {
       "2026-03-01": 80,
       "2026-03-02": 150,
@@ -818,7 +817,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/sister.unhas.ac.id.ico",
     "slug": "sister-unhas",
     "status": "down",
-    "uptime": "21.13%",
+    "uptime": "21.12%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -829,7 +828,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 1196,
+      "2026-12-25": 9,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1192,8 +1192,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -1211,7 +1210,7 @@
     "timeDay": 2372,
     "timeWeek": 2717,
     "timeMonth": 2843,
-    "timeYear": 2726,
+    "timeYear": 2728,
     "dailyMinutesDown": {
       "2026-03-27": 25,
       "2026-03-28": 62,
@@ -1310,7 +1309,7 @@
     "timeDay": 2665,
     "timeWeek": 3766,
     "timeMonth": 3454,
-    "timeYear": 3112,
+    "timeYear": 3114,
     "dailyMinutesDown": {
       "2026-04-21": 64,
       "2026-04-22": 868,
@@ -1398,7 +1397,7 @@
     "timeDay": 2117,
     "timeWeek": 2451,
     "timeMonth": 2431,
-    "timeYear": 2608,
+    "timeYear": 2611,
     "dailyMinutesDown": {
       "2026-03-30": 46,
       "2026-04-01": 130,
@@ -1493,7 +1492,7 @@
     "timeDay": 2278,
     "timeWeek": 3493,
     "timeMonth": 2886,
-    "timeYear": 2911,
+    "timeYear": 2913,
     "dailyMinutesDown": {
       "2026-03-14": 97,
       "2026-03-16": 104,
@@ -1598,7 +1597,7 @@
     "timeDay": 2187,
     "timeWeek": 2498,
     "timeMonth": 2365,
-    "timeYear": 2272,
+    "timeYear": 2273,
     "dailyMinutesDown": {
       "2026-03-17": 83,
       "2026-03-18": 48,
@@ -1707,9 +1706,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1167,
+    "timeYear": 1169,
     "dailyMinutesDown": {
-      "2026-12-24": 1197,
+      "2026-12-25": 9,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -2072,8 +2072,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -2091,7 +2090,7 @@
     "timeDay": 2767,
     "timeWeek": 2944,
     "timeMonth": 2670,
-    "timeYear": 2901,
+    "timeYear": 2903,
     "dailyMinutesDown": {
       "2026-03-28": 63,
       "2026-03-29": 22,
@@ -2197,7 +2196,7 @@
     "timeDay": 2280,
     "timeWeek": 3073,
     "timeMonth": 2688,
-    "timeYear": 4518,
+    "timeYear": 4519,
     "dailyMinutesDown": {
       "2026-03-22": 17,
       "2026-03-24": 289,
@@ -2296,7 +2295,7 @@
     "timeDay": 2271,
     "timeWeek": 3854,
     "timeMonth": 2943,
-    "timeYear": 2154,
+    "timeYear": 2157,
     "dailyMinutesDown": {
       "2026-03-16": 104,
       "2026-03-17": 142,
@@ -2394,7 +2393,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/forestry.unhas.ac.id.ico",
     "slug": "fakultas-kehutanan",
     "status": "up",
-    "uptime": "98.49%",
+    "uptime": "98.50%",
     "uptimeDay": "91.75%",
     "uptimeWeek": "96.31%",
     "uptimeMonth": "96.42%",
@@ -2403,7 +2402,7 @@
     "timeDay": 2088,
     "timeWeek": 2936,
     "timeMonth": 2822,
-    "timeYear": 2355,
+    "timeYear": 2357,
     "dailyMinutesDown": {
       "2026-03-23": 83,
       "2026-03-25": 32,
@@ -2693,7 +2692,7 @@
     "timeDay": 2573,
     "timeWeek": 2944,
     "timeMonth": 2728,
-    "timeYear": 2800,
+    "timeYear": 2801,
     "dailyMinutesDown": {
       "2026-04-01": 75,
       "2026-04-03": 757,
@@ -2792,7 +2791,7 @@
     "timeDay": 3596,
     "timeWeek": 4289,
     "timeMonth": 4568,
-    "timeYear": 3400,
+    "timeYear": 3406,
     "dailyMinutesDown": {
       "2026-06-07": 167,
       "2026-06-12": 231,
@@ -2893,7 +2892,7 @@
     "timeDay": 2539,
     "timeWeek": 2804,
     "timeMonth": 2685,
-    "timeYear": 2488,
+    "timeYear": 2490,
     "dailyMinutesDown": {
       "2026-03-17": 140,
       "2026-03-18": 45,
@@ -3003,7 +3002,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 1197,
+      "2026-12-25": 10,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -3366,8 +3366,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -3385,7 +3384,7 @@
     "timeDay": 2003,
     "timeWeek": 2363,
     "timeMonth": 2636,
-    "timeYear": 2943,
+    "timeYear": 2948,
     "dailyMinutesDown": {
       "2026-03-12": 26,
       "2026-03-13": 53,
