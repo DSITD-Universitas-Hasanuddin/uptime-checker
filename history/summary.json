@@ -13,7 +13,7 @@
     "time": 3725,
     "timeDay": 5431,
     "timeWeek": 3873,
-    "timeMonth": 3835,
+    "timeMonth": 3822,
     "timeYear": 4078,
     "dailyMinutesDown": {
       "2026-05-05": 91,
@@ -115,13 +115,13 @@
     "status": "down",
     "uptime": "96.68%",
     "uptimeDay": "2.19%",
-    "uptimeWeek": "44.09%",
-    "uptimeMonth": "48.91%",
-    "uptimeYear": "86.78%",
+    "uptimeWeek": "42.96%",
+    "uptimeMonth": "48.65%",
+    "uptimeYear": "86.76%",
     "time": 3485,
     "timeDay": 4419,
     "timeWeek": 3809,
-    "timeMonth": 3711,
+    "timeMonth": 3689,
     "timeYear": 3761,
     "dailyMinutesDown": {
       "2026-10-03": 671,
@@ -207,7 +207,7 @@
       "2026-12-24": 547,
       "2026-12-25": 599,
       "2026-12-26": 678,
-      "2026-12-28": 172,
+      "2026-12-28": 286,
       "2026-12-27": 1313
     }
   },
@@ -221,11 +221,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.35%",
+    "uptimeYear": "98.37%",
     "time": 756,
     "timeDay": 427,
     "timeWeek": 457,
-    "timeMonth": 478,
+    "timeMonth": 479,
     "timeYear": 723,
     "dailyMinutesDown": {
       "2026-01-02": 698,
@@ -256,7 +256,7 @@
     "time": 1522,
     "timeDay": 1336,
     "timeWeek": 1217,
-    "timeMonth": 1274,
+    "timeMonth": 1270,
     "timeYear": 1518,
     "dailyMinutesDown": {
       "2026-01-15": 18,
@@ -353,7 +353,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/sikola.unhas.ac.id.ico",
     "slug": "sikola-unhas",
     "status": "down",
-    "uptime": "71.40%",
+    "uptime": "71.39%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -371,7 +371,7 @@
       "2025-12-29": 1440,
       "2026-01-09": 108,
       "2026-01-24": 16,
-      "2026-12-28": 204,
+      "2026-12-28": 318,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -714,7 +714,7 @@
     "time": 2129,
     "timeDay": 2175,
     "timeWeek": 2047,
-    "timeMonth": 2479,
+    "timeMonth": 2489,
     "timeYear": 2266,
     "dailyMinutesDown": {
       "2026-03-01": 80,
@@ -826,7 +826,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-28": 204,
+      "2026-12-28": 318,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -1207,7 +1207,7 @@
     "time": 2667,
     "timeDay": 3673,
     "timeWeek": 2908,
-    "timeMonth": 2919,
+    "timeMonth": 2926,
     "timeYear": 2749,
     "dailyMinutesDown": {
       "2026-03-27": 25,
@@ -1306,7 +1306,7 @@
     "time": 3054,
     "timeDay": 3141,
     "timeWeek": 2917,
-    "timeMonth": 3443,
+    "timeMonth": 3419,
     "timeYear": 3132,
     "dailyMinutesDown": {
       "2026-04-21": 64,
@@ -1394,7 +1394,7 @@
     "time": 2539,
     "timeDay": 2595,
     "timeWeek": 2543,
-    "timeMonth": 2494,
+    "timeMonth": 2499,
     "timeYear": 2631,
     "dailyMinutesDown": {
       "2026-03-30": 46,
@@ -1489,7 +1489,7 @@
     "time": 2853,
     "timeDay": 2648,
     "timeWeek": 2540,
-    "timeMonth": 2853,
+    "timeMonth": 2849,
     "timeYear": 2923,
     "dailyMinutesDown": {
       "2026-03-14": 97,
@@ -1594,7 +1594,7 @@
     "time": 2218,
     "timeDay": 2785,
     "timeWeek": 2368,
-    "timeMonth": 2376,
+    "timeMonth": 2379,
     "timeYear": 2290,
     "dailyMinutesDown": {
       "2026-03-17": 83,
@@ -1706,7 +1706,7 @@
     "timeMonth": 0,
     "timeYear": 1171,
     "dailyMinutesDown": {
-      "2026-12-28": 204,
+      "2026-12-28": 318,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -2087,7 +2087,7 @@
     "time": 2856,
     "timeDay": 2448,
     "timeWeek": 3924,
-    "timeMonth": 2945,
+    "timeMonth": 2953,
     "timeYear": 2929,
     "dailyMinutesDown": {
       "2026-03-28": 63,
@@ -2193,8 +2193,8 @@
     "time": 4505,
     "timeDay": 2405,
     "timeWeek": 3054,
-    "timeMonth": 2708,
-    "timeYear": 4543,
+    "timeMonth": 2712,
+    "timeYear": 4545,
     "dailyMinutesDown": {
       "2026-03-22": 17,
       "2026-03-24": 289,
@@ -2292,7 +2292,7 @@
     "time": 2059,
     "timeDay": 2604,
     "timeWeek": 3627,
-    "timeMonth": 2964,
+    "timeMonth": 2947,
     "timeYear": 2180,
     "dailyMinutesDown": {
       "2026-03-16": 104,
@@ -2399,7 +2399,7 @@
     "time": 2314,
     "timeDay": 2872,
     "timeWeek": 2682,
-    "timeMonth": 2820,
+    "timeMonth": 2800,
     "timeYear": 2373,
     "dailyMinutesDown": {
       "2026-03-23": 83,
@@ -2509,7 +2509,7 @@
     "time": 1700,
     "timeDay": 1369,
     "timeWeek": 1371,
-    "timeMonth": 1399,
+    "timeMonth": 1395,
     "timeYear": 1697,
     "dailyMinutesDown": {
       "2026-01-20": 18,
@@ -2615,7 +2615,7 @@
     "uptime": "98.77%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "98.92%",
-    "uptimeMonth": "87.83%",
+    "uptimeMonth": "88.09%",
     "uptimeYear": "95.69%",
     "time": 1572,
     "timeDay": 1041,
@@ -2689,7 +2689,7 @@
     "time": 2733,
     "timeDay": 2742,
     "timeWeek": 2869,
-    "timeMonth": 2719,
+    "timeMonth": 2718,
     "timeYear": 2816,
     "dailyMinutesDown": {
       "2026-04-01": 75,
@@ -2788,7 +2788,7 @@
     "time": 3142,
     "timeDay": 4289,
     "timeWeek": 4215,
-    "timeMonth": 4326,
+    "timeMonth": 4270,
     "timeYear": 3453,
     "dailyMinutesDown": {
       "2026-06-07": 167,
@@ -2889,7 +2889,7 @@
     "time": 2407,
     "timeDay": 2403,
     "timeWeek": 2389,
-    "timeMonth": 2649,
+    "timeMonth": 2655,
     "timeYear": 2505,
     "dailyMinutesDown": {
       "2026-03-17": 140,
@@ -3000,7 +3000,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-28": 205,
+      "2026-12-28": 319,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -3381,7 +3381,7 @@
     "time": 2762,
     "timeDay": 2135,
     "timeWeek": 2275,
-    "timeMonth": 2619,
+    "timeMonth": 2624,
     "timeYear": 2976,
     "dailyMinutesDown": {
       "2026-03-12": 26,
